@@ -1,0 +1,6 @@
+{
+  "name": "Wayfinder",
+  "description": "Personal AI career companion that understands each student's background, adapts to their schedule, and guides them step by step toward their career goal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
